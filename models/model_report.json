@@ -1,0 +1,457 @@
+{
+  "model_path": "models\\cartpole_mdp_model.npz",
+  "roundtrip_exact": 1,
+  "truncated_both_with_terminated": 1,
+  "summary": {
+    "n_states": 10000,
+    "n_actions": 2,
+    "n_model_states": 10001,
+    "terminal_state": 10000,
+    "gamma": 0.99,
+    "n_samples": 440511,
+    "visited_source_states": 1327,
+    "states_with_all_actions": 864,
+    "visited_state_action_pairs": 2191,
+    "total_state_action_pairs": 20000,
+    "state_action_coverage": 0.10955,
+    "unvisited_state_action_pairs": 17809,
+    "pairs_1_to_4": 1034,
+    "pairs_5_to_29": 566,
+    "pairs_30_plus": 591,
+    "n_terminal_transitions": 10194,
+    "observed_transition_edges": 8473,
+    "avg_branching_factor": 3.867183934276586,
+    "max_branching_factor": 16,
+    "pairs_ge5": 1157,
+    "stochastic_pairs_ge5": 1125,
+    "stochastic_pair_rate_ge5": 0.9723422644770959,
+    "mean_entropy_bits_ge5": 1.7236833400188056
+  },
+  "ambiguous_next_states_count": 133,
+  "spotlight_5602": {
+    "state_idx": 5602,
+    "as_next_terminated": 1671,
+    "as_next_non_terminated": 2101
+  },
+  "example_transitions_5702_0": [
+    [
+      5602,
+      0.07647058823529412
+    ],
+    [
+      5603,
+      0.011764705882352941
+    ],
+    [
+      5702,
+      0.029411764705882353
+    ],
+    [
+      5703,
+      0.0058823529411764705
+    ],
+    [
+      10000,
+      0.8764705882352941
+    ]
+  ],
+  "policy_shift_5455_0_to_5455": {
+    "combined": {
+      "count": 4547,
+      "hits": 2864,
+      "prob": 0.6298658456124917
+    },
+    "random": {
+      "count": 3479,
+      "hits": 2081,
+      "prob": 0.5981603909169302
+    },
+    "guided": {
+      "count": 1068,
+      "hits": 783,
+      "prob": 0.7331460674157303
+    }
+  },
+  "sample_size_analysis": {
+    "combined": [
+      {
+        "sample_size": 1000,
+        "visited_source_states": 125,
+        "visited_pairs": 198,
+        "state_action_coverage": 0.0099,
+        "observed_edges": 407,
+        "common_pairs": 0,
+        "mean_abs_reward_change": null,
+        "mean_tv_change": null,
+        "max_tv_change": null
+      },
+      {
+        "sample_size": 5000,
+        "visited_source_states": 264,
+        "visited_pairs": 437,
+        "state_action_coverage": 0.02185,
+        "observed_edges": 1162,
+        "common_pairs": 198,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.2654241349061755,
+        "max_tv_change": 0.9230769230769231
+      },
+      {
+        "sample_size": 10000,
+        "visited_source_states": 325,
+        "visited_pairs": 534,
+        "state_action_coverage": 0.0267,
+        "observed_edges": 1514,
+        "common_pairs": 437,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.11636064019663589,
+        "max_tv_change": 0.9
+      },
+      {
+        "sample_size": 25000,
+        "visited_source_states": 555,
+        "visited_pairs": 882,
+        "state_action_coverage": 0.0441,
+        "observed_edges": 2690,
+        "common_pairs": 534,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.18734163886120306,
+        "max_tv_change": 0.9090909090909091
+      },
+      {
+        "sample_size": 50000,
+        "visited_source_states": 709,
+        "visited_pairs": 1114,
+        "state_action_coverage": 0.0557,
+        "observed_edges": 3620,
+        "common_pairs": 882,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.13809641832998756,
+        "max_tv_change": 0.875
+      },
+      {
+        "sample_size": 100000,
+        "visited_source_states": 899,
+        "visited_pairs": 1441,
+        "state_action_coverage": 0.07205,
+        "observed_edges": 4894,
+        "common_pairs": 1114,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.1452025306650045,
+        "max_tv_change": 0.8571428571428572
+      },
+      {
+        "sample_size": 150000,
+        "visited_source_states": 1037,
+        "visited_pairs": 1670,
+        "state_action_coverage": 0.0835,
+        "observed_edges": 5940,
+        "common_pairs": 1441,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.10375531374286842,
+        "max_tv_change": 0.8571428571428572
+      },
+      {
+        "sample_size": 200000,
+        "visited_source_states": 1122,
+        "visited_pairs": 1833,
+        "state_action_coverage": 0.09165,
+        "observed_edges": 6627,
+        "common_pairs": 1670,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.06966246937104739,
+        "max_tv_change": 0.8
+      },
+      {
+        "sample_size": 300000,
+        "visited_source_states": 1214,
+        "visited_pairs": 1995,
+        "state_action_coverage": 0.09975,
+        "observed_edges": 7507,
+        "common_pairs": 1833,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.08338888593996036,
+        "max_tv_change": 0.8571428571428572
+      },
+      {
+        "sample_size": 400000,
+        "visited_source_states": 1316,
+        "visited_pairs": 2165,
+        "state_action_coverage": 0.10825,
+        "observed_edges": 8257,
+        "common_pairs": 1995,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.06920924008817121,
+        "max_tv_change": 0.8
+      },
+      {
+        "sample_size": 440511,
+        "visited_source_states": 1327,
+        "visited_pairs": 2191,
+        "state_action_coverage": 0.10955,
+        "observed_edges": 8473,
+        "common_pairs": 2165,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.024637241634059878,
+        "max_tv_change": 0.75
+      }
+    ],
+    "random": [
+      {
+        "sample_size": 1000,
+        "visited_source_states": 152,
+        "visited_pairs": 240,
+        "state_action_coverage": 0.012,
+        "observed_edges": 495,
+        "common_pairs": 0,
+        "mean_abs_reward_change": null,
+        "mean_tv_change": null,
+        "max_tv_change": null
+      },
+      {
+        "sample_size": 5000,
+        "visited_source_states": 212,
+        "visited_pairs": 366,
+        "state_action_coverage": 0.0183,
+        "observed_edges": 1068,
+        "common_pairs": 240,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.2744924440566608,
+        "max_tv_change": 0.9166666666666666
+      },
+      {
+        "sample_size": 10000,
+        "visited_source_states": 241,
+        "visited_pairs": 413,
+        "state_action_coverage": 0.02065,
+        "observed_edges": 1412,
+        "common_pairs": 366,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.15777137882232728,
+        "max_tv_change": 0.8
+      },
+      {
+        "sample_size": 25000,
+        "visited_source_states": 345,
+        "visited_pairs": 591,
+        "state_action_coverage": 0.02955,
+        "observed_edges": 2135,
+        "common_pairs": 413,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.18815148991978714,
+        "max_tv_change": 0.8333333333333334
+      },
+      {
+        "sample_size": 50000,
+        "visited_source_states": 415,
+        "visited_pairs": 702,
+        "state_action_coverage": 0.0351,
+        "observed_edges": 2610,
+        "common_pairs": 591,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.11514777650761275,
+        "max_tv_change": 0.8571428571428572
+      },
+      {
+        "sample_size": 100000,
+        "visited_source_states": 567,
+        "visited_pairs": 936,
+        "state_action_coverage": 0.0468,
+        "observed_edges": 3458,
+        "common_pairs": 702,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.13140594757291796,
+        "max_tv_change": 0.875
+      },
+      {
+        "sample_size": 150000,
+        "visited_source_states": 611,
+        "visited_pairs": 1024,
+        "state_action_coverage": 0.0512,
+        "observed_edges": 3884,
+        "common_pairs": 936,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.07396105703320201,
+        "max_tv_change": 0.6666666666666667
+      },
+      {
+        "sample_size": 200000,
+        "visited_source_states": 681,
+        "visited_pairs": 1143,
+        "state_action_coverage": 0.05715,
+        "observed_edges": 4308,
+        "common_pairs": 1024,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.06856091087352228,
+        "max_tv_change": 0.75
+      },
+      {
+        "sample_size": 222557,
+        "visited_source_states": 706,
+        "visited_pairs": 1194,
+        "state_action_coverage": 0.0597,
+        "observed_edges": 4486,
+        "common_pairs": 1143,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.02886039753597987,
+        "max_tv_change": 0.8571428571428572
+      }
+    ],
+    "guided": [
+      {
+        "sample_size": 1000,
+        "visited_source_states": 95,
+        "visited_pairs": 138,
+        "state_action_coverage": 0.0069,
+        "observed_edges": 273,
+        "common_pairs": 0,
+        "mean_abs_reward_change": null,
+        "mean_tv_change": null,
+        "max_tv_change": null
+      },
+      {
+        "sample_size": 5000,
+        "visited_source_states": 271,
+        "visited_pairs": 382,
+        "state_action_coverage": 0.0191,
+        "observed_edges": 870,
+        "common_pairs": 138,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.23917147192842364,
+        "max_tv_change": 0.9230769230769231
+      },
+      {
+        "sample_size": 10000,
+        "visited_source_states": 400,
+        "visited_pairs": 567,
+        "state_action_coverage": 0.02835,
+        "observed_edges": 1389,
+        "common_pairs": 382,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.1456762757476885,
+        "max_tv_change": 0.8888888888888888
+      },
+      {
+        "sample_size": 25000,
+        "visited_source_states": 548,
+        "visited_pairs": 809,
+        "state_action_coverage": 0.04045,
+        "observed_edges": 2166,
+        "common_pairs": 567,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.15625687035321414,
+        "max_tv_change": 0.8571428571428572
+      },
+      {
+        "sample_size": 50000,
+        "visited_source_states": 635,
+        "visited_pairs": 968,
+        "state_action_coverage": 0.0484,
+        "observed_edges": 2951,
+        "common_pairs": 809,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.14263284165999038,
+        "max_tv_change": 0.8571428571428572
+      },
+      {
+        "sample_size": 100000,
+        "visited_source_states": 813,
+        "visited_pairs": 1249,
+        "state_action_coverage": 0.06245,
+        "observed_edges": 4082,
+        "common_pairs": 968,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.14082436426222478,
+        "max_tv_change": 0.9375
+      },
+      {
+        "sample_size": 150000,
+        "visited_source_states": 889,
+        "visited_pairs": 1385,
+        "state_action_coverage": 0.06925,
+        "observed_edges": 4788,
+        "common_pairs": 1249,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.09184321166946319,
+        "max_tv_change": 0.8
+      },
+      {
+        "sample_size": 200000,
+        "visited_source_states": 956,
+        "visited_pairs": 1516,
+        "state_action_coverage": 0.0758,
+        "observed_edges": 5413,
+        "common_pairs": 1385,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.08234637217129337,
+        "max_tv_change": 0.8333333333333334
+      },
+      {
+        "sample_size": 217954,
+        "visited_source_states": 984,
+        "visited_pairs": 1559,
+        "state_action_coverage": 0.07795,
+        "observed_edges": 5651,
+        "common_pairs": 1516,
+        "mean_abs_reward_change": 0.0,
+        "mean_tv_change": 0.03352492605849903,
+        "max_tv_change": 0.6666666666666667
+      }
+    ]
+  },
+  "holdout_evaluation": {
+    "split": {
+      "test_ratio": 0.2,
+      "seed": 42,
+      "train_rows": 350062,
+      "test_rows": 90449,
+      "train_episodes": 8400,
+      "test_episodes": 2100
+    },
+    "combined": {
+      "n_test_samples": 90449,
+      "covered_samples": 90272,
+      "unvisited_samples": 177,
+      "pair_coverage_rate": 0.9980430961094098,
+      "unseen_edge_count": 649,
+      "unseen_edge_rate_on_covered": 0.007189383197447713,
+      "top1_acc_on_covered": 0.5037774725274725,
+      "top1_acc_overall": 0.5027916284314918,
+      "mean_prob_true_next": 0.37142328920855,
+      "mean_nll_on_covered": 1.5466992384218319,
+      "terminal_acc_on_covered": 0.9874490428925913,
+      "terminal_brier_on_covered": 0.007907841063657006,
+      "reward_mae_on_covered": 0.0
+    },
+    "random": {
+      "n_test_samples": 44508,
+      "covered_samples": 44426,
+      "unvisited_samples": 82,
+      "pair_coverage_rate": 0.9981576345825469,
+      "unseen_edge_count": 219,
+      "unseen_edge_rate_on_covered": 0.004929545761491019,
+      "top1_acc_on_covered": 0.4817899428262729,
+      "top1_acc_overall": 0.4809023096971331,
+      "mean_prob_true_next": 0.3581953332117709,
+      "mean_nll_on_covered": 1.527934867842482,
+      "terminal_acc_on_covered": 0.9751496871201548,
+      "terminal_brier_on_covered": 0.015432626054154023,
+      "reward_mae_on_covered": 0.0
+    },
+    "guided": {
+      "n_test_samples": 45941,
+      "covered_samples": 45846,
+      "unvisited_samples": 95,
+      "pair_coverage_rate": 0.9979321303410896,
+      "unseen_edge_count": 430,
+      "unseen_edge_rate_on_covered": 0.009379226104785587,
+      "top1_acc_on_covered": 0.5250839767918685,
+      "top1_acc_overall": 0.5239981715678805,
+      "mean_prob_true_next": 0.38424153230758257,
+      "mean_nll_on_covered": 1.5648824153042158,
+      "terminal_acc_on_covered": 0.9993674475417703,
+      "terminal_brier_on_covered": 0.0006161231823193158,
+      "reward_mae_on_covered": 0.0
+    }
+  }
+}
