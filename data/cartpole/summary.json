@@ -1,0 +1,111 @@
+{
+  "config": {
+    "seed": 42,
+    "random_episodes": 10000,
+    "guided_episodes": 500,
+    "random_rate": 0.3,
+    "lookahead": 0.1,
+    "gym_version": "1.2.3",
+    "numpy_version": "2.4.2",
+    "env_id": "CartPole-v1"
+  },
+  "audit": {
+    "raw_rows": 440511,
+    "invalid_rows": 0,
+    "flag_counts": {
+      "nonfinite": 0,
+      "action": 0,
+      "reward": 0,
+      "state": 0,
+      "next_state": 0,
+      "step": 0,
+      "start_terminal": 0,
+      "termination": 0,
+      "time_limit": 0,
+      "episode_end": 0,
+      "continuity": 0,
+      "policy": 0
+    },
+    "rejected_episodes": [],
+    "rows_removed": 0,
+    "clean_rows": 440511,
+    "episodes": 10500
+  },
+  "n_states": 10000,
+  "n_actions": 2,
+  "combined": {
+    "rows": 440511,
+    "episodes": 10500,
+    "terminated": 10194,
+    "truncated": 307,
+    "both": 1,
+    "left": 220025,
+    "right": 220486,
+    "source_states": 1327,
+    "all_states": 1347,
+    "next_only_states": 20,
+    "both_actions": 864,
+    "pairs": 2191,
+    "unseen_pairs": 17809,
+    "pairs_1_to_4": 1034,
+    "pairs_5_to_29": 566,
+    "pairs_30_plus": 591,
+    "median_visits": 5.0,
+    "state_pct": 13.27,
+    "pair_pct": 10.955
+  },
+  "random": {
+    "rows": 222557,
+    "episodes": 10000,
+    "terminated": 10000,
+    "truncated": 0,
+    "both": 0,
+    "left": 111054,
+    "right": 111503,
+    "source_states": 706,
+    "all_states": 720,
+    "next_only_states": 14,
+    "both_actions": 488,
+    "pairs": 1194,
+    "unseen_pairs": 18806,
+    "pairs_1_to_4": 589,
+    "pairs_5_to_29": 248,
+    "pairs_30_plus": 357,
+    "median_visits": 5.0,
+    "state_pct": 7.06,
+    "pair_pct": 5.97
+  },
+  "guided": {
+    "rows": 217954,
+    "episodes": 500,
+    "terminated": 194,
+    "truncated": 307,
+    "both": 1,
+    "left": 108971,
+    "right": 108983,
+    "source_states": 984,
+    "all_states": 992,
+    "next_only_states": 8,
+    "both_actions": 575,
+    "pairs": 1559,
+    "unseen_pairs": 18441,
+    "pairs_1_to_4": 756,
+    "pairs_5_to_29": 452,
+    "pairs_30_plus": 351,
+    "median_visits": 5.0,
+    "state_pct": 9.84,
+    "pair_pct": 7.795
+  },
+  "equal_steps": {
+    "random": {
+      "steps": 217954,
+      "source_states": 702,
+      "pairs": 1185
+    },
+    "guided": {
+      "steps": 217954,
+      "source_states": 984,
+      "pairs": 1559
+    }
+  }
+}
